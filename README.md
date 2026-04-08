@@ -1,5 +1,9 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00F7FF&height=200&section=header&text=Priya%20Soni&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
+</p>
+
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=35&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=✨+Priya+Soni+✨;📊+Data+Analyst;🚀+Turning+Data+Into+Insights" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=38&duration=2500&pause=800&color=00F7FF&background=0D1117&center=true&vCenter=true&width=750&height=80&lines=Data+Analyst;Turning+Data+Into+Insights;SQL+%7C+Python+%7C+Power+BI" />
 </h1>
 
 <h3 align="center">💎 Data Analyst | SQL • Python • Power BI 💎</h3>
@@ -52,8 +56,8 @@
 ## 📈 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=radical&border_radius=20" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=your-username&theme=radical&border_radius=20" />
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=radical&hide_border=true" />
 </p>
 
 ---
@@ -64,25 +68,9 @@
   <a href="mailto:ps14aug@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail" />
   </a>
-  <a href="[https://[www.linkedin.com](https://www.linkedin.com/in/priya-soni-7833a868/)/](https://www.linkedin.com/in/priya-soni-7833a868/)">
+  <a href="https://www.linkedin.com/">
     <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin" />
   </a>
-</p>
-
----
-
-## ✨ Data Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
-</p>
-
----
-
-## 💫 Fun Touch
-
-<p align="center">
-  <img src="https://readme-jokes.vercel.app/api?theme=dark" />
 </p>
 
 ---
